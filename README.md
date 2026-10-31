@@ -99,3 +99,8 @@ Replace `<username>` with your Replicate handle. The push command will bundle `p
 - The predictor disables LoRAs between runs and performs aggressive CUDA memory cleanup to reduce fragmentation during repeat invocations.
 - For deeper customization (e.g., context parallelism or longer clips), refer to the upstream [LongCat-Video repository](https://github.com/meituan-longcat/LongCat-Video).
 
+## License
+
+The code in this repository is licensed under the [Apache License 2.0](LICENSE).
+
+The model weights are not covered by this license. [meituan-longcat/LongCat-Video](https://huggingface.co/meituan-longcat/LongCat-Video) is released under the [MIT](https://github.com/meituan-longcat/LongCat-Video/blob/main/LICENSE) license.
